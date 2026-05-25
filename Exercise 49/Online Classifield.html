@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <title>Online Classifieds</title>
+    </head>
+    <body style="background-color: lightcyan; padding: 20px; border: 1px solid blue;">
+
+        <h1 style="color: red;">Online Classifieds Search Form</h1>
+        <hr>
+        <form>
+            <p><strong>1) Search for a classified in the following sections:</strong></p>
+            <table cellpadding="4">
+                <tr>
+                    <td>
+                        <input type="radio" name="section" value="employment"> Employment
+                    </td>
+                    <td>
+                        <input type="radio" name="section" value="personal"> Personal
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="radio" name="section" value="forsale" checked> For Sale
+                    </td>
+                    <td>
+                        <input type="radio" name="section" value="misc"> Miscellanecus
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="radio" name="section" value="housing"> Housing
+                    </td>
+                    <td>
+                        <input type="radio" name="section" value="all"> All of the above
+                    </td>
+                </tr>
+            </table>
+
+            <p><strong>2) Search the following publications:</strong></p>
+            <table cellpadding="4">
+                <tr>
+                    <td>
+                        <input type="checkbox" name="pub" value="midwest" checked> Midwest times
+                    </td>
+                    <td>
+                        <input type="checkbox" name="pub" value="modern"> Modern News
+                    </td>
+                    <td>
+                        <input type="checkbox" name="pub" value="employment"> Employment Today
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="checkbox" name="pub" value="greatlakes" checked> Great Lakes Classifieds
+                    </td>
+                    <td>
+                        <input type="checkbox" name="pub" value="middleton"> Middleton Daily
+                    </td>
+                    <td>
+                        <input type="checkbox" name="pub" value="cashtown"> Cashtown Daily News
+                    </td>
+                </tr>
+            </table>
+
+            <p><strong>3) From to</strong>
+                <input type="text" name="from_date" size="12" placeholder="mm/ydd/yy">
+                &nbsp;<strong>to</strong>
+                <input type="text" name="to_date" size="12" placeholder="mm/dd/yy">
+            </p>
+
+            <p><strong>4) Enter a few keywords to describe the classified</strong></p>
+            <input type="text" name="keywords" size="70">
+
+            <p><strong>5) Click one of the options below:</strong></p>
+             <input type="image" src="Search.gif" alt="Search" title="Search simulation">
+            <a href="Help.gif"><img src="Help.gif" alt="Help" title="Display Help Page" style="vertical-align:middle;"></a>
+            <img src="Cancel.gif" alt="Cancel" style="cursor:pointer; vertical-align:middle;">
+        </form>
+    </body>
+</html>
